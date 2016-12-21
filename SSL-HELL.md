@@ -13,6 +13,8 @@
 
 *А они у нас сейчас есть*. К тому же https://www.ssllabs.com/ssltest/analyze.html?d=compscicenter.ru&hideResults=on показывает, что OCSP не работает (!)
 
+Ссылка, как сделать это правильно. https://www.8host.com/blog/nastrojka-ocsp-stapling-na-serverax-apache-i-nginx/ Но надо понять, будет ли оно использоваться-то? Если промежуточный сертификат есть в ssl_certificate
+
 
 `cscweb_tls_server_bundle.crt` используется для nginx директивы `ssl_certificate`:
 
