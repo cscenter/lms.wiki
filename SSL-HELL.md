@@ -7,9 +7,11 @@
 1. Пока не понимаю. Видимо, какой-то промежуточный, но пока не нашёл какой.
 2. Root CA
 
-Важное замечание, которое надо проверить:
+Важное замечание, которое похоже мой случай:
 
-> ssl_trusted_certificate используется только при включенном OCSP stapling. И только если корневых и промежуточных нет в ssl_certificate. *А они у нас сейчас есть*
+> ssl_trusted_certificate используется только при включенном OCSP stapling. И только если корневых и промежуточных нет в ssl_certificate. 
+
+*А они у нас сейчас есть*. К тому же https://www.ssllabs.com/ssltest/analyze.html?d=compscicenter.ru&hideResults=on показывает, что OCSP не работает (!)
 
 
 `cscweb_tls_server_bundle.crt` используется для nginx директивы `ssl_certificate`:
