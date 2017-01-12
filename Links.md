@@ -1,1 +1,6 @@
 https://codehs.com/ <-- Неплохая цветовая схема. + надо посмотреть, что внутри.
+
+* http://uacademy.splash.html.themeforest.createit.pl/
+* http://preview.themeforest.net/item/buntington-education-html-template/full_screen_preview/8591207?ref=wpfreeware (очень чисто смотрится, COURSE DOWNLOADS можно содрать, сайдбар крут)
+
+http://preview.themeforest.net/item/universe-education-college-responsive-template/full_screen_preview/6741738?ref=wpfreeware (course single <-- ширина хороша и всё по сетке)
