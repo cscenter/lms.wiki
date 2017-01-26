@@ -1,5 +1,7 @@
 https://codehs.com/ <-- Неплохая цветовая схема. + надо посмотреть, что внутри.
 
+vixor theme http://damterthemes.com/theme/vixor/1.0.7/ Выглядить очень даже аккуратно, можно вдохновляться по мере необходимости
+
 * http://uacademy.splash.html.themeforest.createit.pl/
 * http://preview.themeforest.net/item/buntington-education-html-template/full_screen_preview/8591207?ref=wpfreeware (очень чисто смотрится, COURSE DOWNLOADS можно содрать, сайдбар крут)
 
