@@ -4,6 +4,8 @@ Septic API for inspiration: https://stepic.org/api/docs/
 
 anytask https://github.com/znick/anytask
 
+look for some inspiration here https://github.com/edx-solutions
+
 mb поменять цвет меню на сайте клуба на #5681b7
 
 Может быть очень полезно в ближайшем будущем. https://simpleisbetterthancomplex.com/tutorial/2016/11/22/django-multiple-file-upload-using-ajax.html
