@@ -1,4 +1,4 @@
-Welcome to the site wiki!
+Ссылки по системам нотификации, фидам и тд!  https://github.com/tschellenbach/stream-framework  https://hashnode.com/post/architecture-how-to-build-a-notification-system-similar-to-facebook-cioms9pud0094mz532hcjzuqd
 
 Septic API for inspiration: https://stepic.org/api/docs/
 
