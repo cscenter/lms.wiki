@@ -6,7 +6,7 @@ anytask https://github.com/znick/anytask
 
 look for some inspiration here https://github.com/edx-solutions
 
-mb поменять цвет меню на сайте клуба на #5681b7
+Если делать единую авторизацию, начать отсюда https://en.wikipedia.org/wiki/Central_Authentication_Service
 
 Может быть очень полезно в ближайшем будущем. https://simpleisbetterthancomplex.com/tutorial/2016/11/22/django-multiple-file-upload-using-ajax.html
 
