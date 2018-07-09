@@ -22,3 +22,4 @@ Q:
 
 * ssh daemon? Зачем он нужен?
 * `fix-legacy-user-id = false` в gerrit-oauth-provider-github-oauth
+* `gitBasicAuthPolicy = OAUTH` ? https://github.com/davido/gerrit-oauth-provider/issues/84
