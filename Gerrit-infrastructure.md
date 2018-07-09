@@ -17,3 +17,8 @@ TODO:
 * create system user account
 * install bazel
 * install `gerrit-oauth-provider` before init gerrit
+
+Q:
+
+* ssh daemon? Зачем он нужен?
+* `fix-legacy-user-id = false` в gerrit-oauth-provider-github-oauth
