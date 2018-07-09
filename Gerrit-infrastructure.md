@@ -9,3 +9,11 @@ Compare and Choose:
 Manual setup:
 
 * http://www.it-recipes.com/articles/blog/207
+
+TODO:
+
+* install JRE
+* install JCE (cryptocurrency extension)
+* create system user account
+* install bazel
+* install `gerrit-oauth-provider` before init gerrit
