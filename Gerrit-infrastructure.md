@@ -17,6 +17,7 @@ TODO:
 * create system user account
 * install bazel
 * install `gerrit-oauth-provider` before init gerrit
+* app for github oauth
 
 Q:
 
