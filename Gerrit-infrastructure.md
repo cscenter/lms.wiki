@@ -18,6 +18,7 @@ TODO:
 * install bazel
 * install `gerrit-oauth-provider` before init gerrit
 * app for github oauth
+* ssl? для этого нужно настроить nginx видимо
 
 Q:
 
