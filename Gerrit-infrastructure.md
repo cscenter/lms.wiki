@@ -20,7 +20,7 @@ TODO:
 * app for github oauth
 * ssl? для этого нужно настроить nginx видимо
 * (тестировать) `gerrit gsql` - Administrative interface to active database 
-
+* multi-master setup что такое?
 Q:
 
 * ssh daemon? Зачем он нужен?
