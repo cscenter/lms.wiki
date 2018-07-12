@@ -19,6 +19,7 @@ TODO:
 * install `gerrit-oauth-provider` before init gerrit
 * app for github oauth
 * ssl? для этого нужно настроить nginx видимо
+* (тестировать) `gerrit gsql` - Administrative interface to active database 
 
 Q:
 
