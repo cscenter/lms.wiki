@@ -25,3 +25,7 @@ Q:
 * ssh daemon? Зачем он нужен?
 * `fix-legacy-user-id = false` в gerrit-oauth-provider-github-oauth
 * `gitBasicAuthPolicy = OAUTH` ? https://github.com/davido/gerrit-oauth-provider/issues/84 Не понимаю, что написано. Надо попробовать оставить OAUTH, после того, как прочитать, нафига вообще gitBasic.. нужен
+
+
+Чтиво:
+http://alblue.bandlem.com/2011/11/git-tip-of-week-git-notes.html
