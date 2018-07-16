@@ -30,3 +30,7 @@ Q:
 
 Чтиво:
 http://alblue.bandlem.com/2011/11/git-tip-of-week-git-notes.html
+
+Inspiration:
+
+https://github.com/kbrebanov/ansible-gerrit
