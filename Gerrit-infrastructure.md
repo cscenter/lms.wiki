@@ -34,3 +34,4 @@ http://alblue.bandlem.com/2011/11/git-tip-of-week-git-notes.html
 Inspiration:
 
 https://github.com/kbrebanov/ansible-gerrit
+https://github.com/bennojoy/openldap_server
