@@ -7,7 +7,7 @@ Compare and Choose:
 * https://github.com/jpnewman/ansible-role-gerrit
 
 Manual setup:
-
+https://github.com/debops/ansible-slapd
 * http://www.it-recipes.com/articles/blog/207
 
 TODO:
