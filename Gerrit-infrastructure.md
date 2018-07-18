@@ -35,3 +35,4 @@ Inspiration:
 
 https://github.com/kbrebanov/ansible-gerrit
 https://github.com/bennojoy/openldap_server
+https://www.digitalocean.com/community/tutorials/how-to-manage-and-use-ldap-servers-with-openldap-utilities
