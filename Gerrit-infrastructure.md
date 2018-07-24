@@ -43,3 +43,6 @@ https://www.digitalocean.com/community/tutorials/how-to-manage-and-use-ldap-serv
 https://gerrit-review.googlesource.com/Documentation/config-mail.html
 Как можно поменять `{$email.settingsUrl}` при использовании прокси-сервера?
 Отправка почты async?
+
+polygerrit можно кастомизировать https://gerrit-review.googlesource.com/Documentation/pg-plugin-dev.html
+
