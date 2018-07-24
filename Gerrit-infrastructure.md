@@ -35,6 +35,7 @@ Inspiration:
 
 https://github.com/kbrebanov/ansible-gerrit
 https://github.com/bennojoy/openldap_server
+https://pro-ldap.ru/tr/zytrax/ape/
 https://www.digitalocean.com/community/tutorials/how-to-manage-and-use-ldap-servers-with-openldap-utilities
 
 
