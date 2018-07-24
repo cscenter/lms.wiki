@@ -41,3 +41,4 @@ https://www.digitalocean.com/community/tutorials/how-to-manage-and-use-ldap-serv
 Вопросы:
 https://gerrit-review.googlesource.com/Documentation/config-mail.html
 Как можно поменять `{$email.settingsUrl}` при использовании прокси-сервера?
+Отправка почты async?
