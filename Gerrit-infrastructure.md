@@ -36,3 +36,8 @@ Inspiration:
 https://github.com/kbrebanov/ansible-gerrit
 https://github.com/bennojoy/openldap_server
 https://www.digitalocean.com/community/tutorials/how-to-manage-and-use-ldap-servers-with-openldap-utilities
+
+
+Вопросы:
+https://gerrit-review.googlesource.com/Documentation/config-mail.html
+Как можно поменять `{$email.settingsUrl}` при использовании прокси-сервера?
