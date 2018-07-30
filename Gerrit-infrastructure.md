@@ -12,20 +12,9 @@ https://github.com/debops/ansible-slapd
 
 TODO:
 
-* install JRE
-* install JCE (cryptocurrency extension)
-* create system user account
 * install bazel
-* install `gerrit-oauth-provider` before init gerrit
-* app for github oauth
-* ssl? для этого нужно настроить nginx видимо
 * (тестировать) `gerrit gsql` - Administrative interface to active database 
 * multi-master setup что такое?
-Q:
-
-* ssh daemon? Зачем он нужен?
-* `fix-legacy-user-id = false` в gerrit-oauth-provider-github-oauth
-* `gitBasicAuthPolicy = OAUTH` ? https://github.com/davido/gerrit-oauth-provider/issues/84 Не понимаю, что написано. Надо попробовать оставить OAUTH, после того, как прочитать, нафига вообще gitBasic.. нужен
 
 
 Чтиво:
@@ -41,12 +30,9 @@ https://www.digitalocean.com/community/tutorials/how-to-manage-and-use-ldap-serv
 
 Вопросы:
 https://gerrit-review.googlesource.com/Documentation/config-mail.html
-Как можно поменять `{$email.settingsUrl}` при использовании прокси-сервера?
 Отправка почты async?
 
 polygerrit можно кастомизировать https://gerrit-review.googlesource.com/Documentation/pg-plugin-dev.html
-
-
 
 
 Как подключаться с помощью куска говна, под названием python-ldap (3.1.0). Надеюсь, что не придётся её использовать, но на всякий случай сохраню прогресс здесь.
