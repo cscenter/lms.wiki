@@ -49,7 +49,7 @@ polygerrit можно кастомизировать https://gerrit-review.googl
 
 
 
-Как подключаться с помощью куска говна, под названием python-ldap. Надеюсь, что не придётся её использовать, но на всякий случай сохраню прогресс здесь.
+Как подключаться с помощью куска говна, под названием python-ldap (3.1.0). Надеюсь, что не придётся её использовать, но на всякий случай сохраню прогресс здесь.
 
 ```
 # -*- coding: utf-8 -*-
@@ -85,6 +85,7 @@ LDAP_TLS_TRUSTED_CA_CERT_FILE = "/Users/jetbrains/Downloads/tmp/trustedCA.crt"
 
 
 ldap.set_option(ldap.OPT_X_TLS_REQUIRE_CERT, ldap.OPT_X_TLS_DEMAND)
+# XXX: On Mac OS add trusted CA to keychain.
 if platform.system() != 'Darwin':
     ldap.set_option(ldap.OPT_X_TLS_CACERTFILE, LDAP_TLS_TRUSTED_CA_CERT_FILE)
 
@@ -99,12 +100,11 @@ def connect():
     connection.network_timeout = 5  # seconds
     connection.protocol_version = ldap.VERSION3
     # Fail if TLS is not available.
-    # FIXME: вроде можно заменить на connection.start_tls_s() ??
+    # FIXME: вроде можно заменить на connection.start_tls_s()  все строчки ниже
     # connection.set_option(ldap.OPT_X_TLS, ldap.OPT_X_TLS_DEMAND)
     # connection.set_option(ldap.OPT_X_TLS_DEMAND, True)
     # connection.set_option(ldap.OPT_X_TLS_NEWCTX, 0)
-    connection.start_tls_s()
-    # FIXME: нужно ли это в конце? connection.set_option(ldap.OPT_X_TLS_NEWCTX, 0)
+    connection.start_tls_s()  # <- open tcp connection here
     return connection
 
 # https://hub.packtpub.com/python-ldap-applications-part-1-installing-and-configuring-python-ldap-library-and-bin/
@@ -146,7 +146,7 @@ print(sys.getdefaultencoding())
 print(sys.stdout.encoding)
 sys.stdout.write('тест')
 ldif_writer = ldif.LDIFWriter(sys.stdout)
-# Doesn't work under python 3 :((((((((((((
+# Не работает в python 3, печаль.
 ldif_writer.unparse(dn, entry)
 
 
