@@ -1,5 +1,7 @@
 Ссылки по системам нотификации, фидам и тд!  https://github.com/tschellenbach/stream-framework  https://hashnode.com/post/architecture-how-to-build-a-notification-system-similar-to-facebook-cioms9pud0094mz532hcjzuqd
 
+TODO: Изучить реализацию фильтров https://github.com/balena-io-modules/rendition/tree/master/src/components/Filters
+
 Septic API for inspiration: https://stepic.org/api/docs/
 
 anytask https://github.com/znick/anytask
